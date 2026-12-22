@@ -1,0 +1,15 @@
+{
+  "format": "16:9",
+  "lang": "en",
+  "theme": { "accent": "#3E8BFF" },
+  "scenes": [
+    { "type": "title", "text": "Your footage|but louder", "accent": "louder", "seconds": 1.8 },
+    { "type": "clip", "file": "clip.mp4", "start": 0, "seconds": 4.4, "glitches": [1.4],
+      "captions": [
+        { "at": 0.2, "text": "Drop any clip in the folder" },
+        { "at": 1.9, "text": "Every hit lands on a word", "accent": "word" },
+        { "at": 3.2, "text": "Like this", "accent": "this", "big": true }
+      ] },
+    { "type": "end", "name": "@yourname", "line": "Shot by you, cut by Claude" }
+  ]
+}

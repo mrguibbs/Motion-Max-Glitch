@@ -1,0 +1,27 @@
+/* Motion Max Glitch: the look. Colours come from video.json (theme). */
+* { box-sizing: border-box; }
+html, body { margin: 0; overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; overflow: hidden; background: var(--ground); color: var(--ink); font-family: "Inter", system-ui, sans-serif; }
+.fill, .scene { position: absolute; inset: 0; }
+.stage { position: absolute; inset: 0; transform-origin: 50% 50%; }
+.flat { background: #17181C; }
+.rich { background: linear-gradient(180deg, #0E1016 0%, var(--ground) 70%); }
+.light { position: absolute; border-radius: 50%; }
+.mottle { opacity: .5; mix-blend-mode: soft-light; background-size: 900px 700px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='700'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='.005 .016' numOctaves='3' seed='4' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>"); }
+.line { position: absolute; left: 0; width: 100%; text-align: center; white-space: pre; font-weight: 720; letter-spacing: -.05em; }
+.line > span { display: inline-block; padding: .12em .08em .22em; margin: -.12em -.08em -.22em; }
+.steel { background: linear-gradient(180deg, #FFF 18%, #DDE1E8 44%, #9AA0AC 68%, #6A6F7A 88%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hot { background: linear-gradient(100deg, var(--accent-hi) 0%, var(--accent) 50%, var(--accent-lo) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.dull { font-family: "Times New Roman", Times, serif; font-weight: 400; letter-spacing: 0; color: #82848C; }
+.ghost { mix-blend-mode: screen; pointer-events: none; }
+.ghost * { background: none !important; color: inherit !important; -webkit-text-fill-color: currentColor; }
+.blk { position: absolute; pointer-events: none; }
+.svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.lab { position: absolute; white-space: pre; font-weight: 600; line-height: 1; padding: .16em .32em .2em; background: rgba(5,6,8,.86); border-radius: .12em; }
+.cap { position: absolute; left: 7%; width: 86%; text-align: center; font-weight: 700; letter-spacing: -.035em; line-height: 1.08; text-wrap: balance; text-shadow: 0 .03em .5em rgba(0,0,0,.75), 0 0 .08em rgba(0,0,0,.6); }
+.scan { background: repeating-linear-gradient(180deg, rgba(0,0,0,.2) 0 2px, rgba(0,0,0,0) 2px 4px); pointer-events: none; }
+.sband { position: absolute; left: 0; width: 100%; background: linear-gradient(180deg, rgba(190,205,230,0), rgba(190,205,230,.08) 55%, rgba(190,205,230,0)); mix-blend-mode: screen; pointer-events: none; }
+.vig { background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.62) 100%); pointer-events: none; }
+.flash { background: #D8DEEA; opacity: 0; mix-blend-mode: screen; pointer-events: none; }
+.bright { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(4,5,9,.5), transparent 28%, transparent 50%, rgba(4,5,9,.72)); }

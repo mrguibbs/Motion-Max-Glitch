@@ -1,0 +1,14 @@
+# your own videos stay on your computer
+videos/*
+!videos/README.md
+
+# made by glitch.mjs
+build/
+look/
+draft.mp4
+final.mp4
+
+node_modules/
+.env*
+.DS_Store
+.claude/settings.local.json

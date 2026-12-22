@@ -1,0 +1,19 @@
+Motion Max Glitch
+A glitch style and one-command video maker, by MrGuibbs (github.com/mrguibbs).
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This is a derivative work of:
+
+  motionmaxxing: looksmaxxing for motion graphics
+  Made by Tejas Makwana (x.com/makwanatejas170) · github.com/Tejashmakwana/motionmaxxing
+  Lives inside FinalMotion · finalmotion.video
+  Licensed under the Apache License, Version 2.0
+
+The engine/ folder is that project. Its own notice, which also covers GSAP,
+three.js, opentype.js and the Inter font, is in engine/NOTICE and still applies.
+GSAP is not open source: it stays under the GreenSock Standard "No Charge"
+License (https://gsap.com/standard-license). Read it before you build a product
+on top of this repository.
+
+What was changed or left out is listed in CHANGES.md. Tejas Makwana is credited
+as the original author and has not endorsed this edition.

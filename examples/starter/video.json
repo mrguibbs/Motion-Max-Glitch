@@ -1,0 +1,13 @@
+{
+  "format": "9:16",
+  "lang": "en",
+  "theme": { "accent": "#FF6A3D" },
+  "scenes": [
+    { "type": "title", "text": "Your video|looks|flat", "accent": "flat" },
+    { "type": "versus", "before": "A plain title", "after": "One|that hits", "accent": "hits" },
+    { "type": "scan", "word": "motion", "labels": ["lands hard", "leaves fast"], "verdict": "on beat" },
+    { "type": "number", "value": 30, "label": "frames every second" },
+    { "type": "words", "text": "Write it|Look at it|Render it" },
+    { "type": "end", "name": "@yourname", "line": "Make yours today" }
+  ]
+}

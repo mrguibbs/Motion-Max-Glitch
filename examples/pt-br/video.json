@@ -1,0 +1,13 @@
+{
+  "format": "9:16",
+  "lang": "pt-BR",
+  "locale": "pt-BR",
+  "theme": { "accent": "#7B61FF" },
+  "scenes": [
+    { "type": "title", "text": "Seu vídeo|está|parado", "accent": "parado" },
+    { "type": "scan", "word": "edição", "labels": ["entra forte", "sai rápido"], "verdict": "no ponto" },
+    { "type": "versus", "before": "Texto comum", "after": "Texto|com vida", "accent": "com vida" },
+    { "type": "words", "text": "Escreva|Olhe|Publique" },
+    { "type": "end", "name": "@seuperfil", "line": "Faça o seu hoje" }
+  ]
+}

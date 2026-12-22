@@ -1,0 +1,7 @@
+{
+  "format": "1600x500",
+  "scenes": [
+    { "type": "title", "text": "Motion Max|Glitch", "accent": "Glitch", "h": 0.8, "cap": 420, "seconds": 2.6 },
+    { "type": "versus", "before": "A plain title", "after": "One that hits|", "accent": "hits", "seconds": 2.8 }
+  ]
+}

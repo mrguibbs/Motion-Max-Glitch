@@ -1,0 +1,6 @@
+@import url("../../../engine/runtime/fonts.css");
+* { box-sizing: border-box; margin: 0; }
+body { width: 1600px; background: #06070A; color: #F3F1EC; font-family: Inter, sans-serif; background-image: radial-gradient(900px 500px at 12% 0, rgba(176,200,240,.24), transparent), radial-gradient(900px 500px at 100% 100%, rgba(255,106,61,.26), transparent); }
+#main { width: 1600px; overflow: hidden; position: relative; }
+b { font-weight: 720; letter-spacing: -.04em; }
+i { position: absolute; font-style: normal; display: block; }
